@@ -1,4 +1,4 @@
-Summary: There are numerous contradicting interior painting techniques and tactics available, which can make even the most simple interior painting projects appear challenging. To achieve the best results, it is vital to separate fact from fantasy when it comes to interior painting ideas for businesses or houses. Check out these common misunderstandings about interior painting that you should correct right away!
+_**Summary: There are numerous contradicting interior painting techniques and tactics available, which can make even the most simple interior painting projects appear challenging. To achieve the best results, it is vital to separate fact from fantasy when it comes to interior painting ideas for businesses or houses. Check out these common misunderstandings about interior painting that you should correct right away!**_
 
 ![](https://static.wixstatic.com/media/ec560a_828ec109d9f2466cbd2033a5a76b29f0~mv2.jpg/v1/fill/w_537,h_313,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/Kellogg%20Parking%20Ramp9_edited.jpg)
 
