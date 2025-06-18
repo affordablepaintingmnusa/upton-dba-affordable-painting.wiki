@@ -28,7 +28,7 @@ Reach out to different neighborhood business proprietors and asset managers. Fir
 
 Choosing an authorized contractor protects you from legal and economic risk. More importantly, it ensures the contractor has met industry standards and safety regulations.
 
-Many who seek “[Commercial Painting Service Near You](https://www.affordablepainting.us/)” end up with results that include unverified painters. Always confirm credentials.
+Many who seek “**[Commercial Painting Service Near You](https://www.affordablepainting.us/)**” end up with results that include unverified painters. Always confirm credentials.
 
 **4. Request Detailed Proposals**
 
